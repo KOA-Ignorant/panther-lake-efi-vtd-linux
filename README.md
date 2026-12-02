@@ -58,6 +58,4 @@ References
 - "Linux EFI configuration source" (https://github.com/torvalds/linux/blob/v6.12/drivers/firmware/efi/Kconfig)
 - "Linux VFIO documentation" (https://docs.kernel.org/driver-api/vfio.html)
 
----
-
-Independent technical investigation — December 2026.
+Independent technical findings — December 2026.
